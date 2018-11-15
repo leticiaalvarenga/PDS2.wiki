@@ -2,4 +2,4 @@
 2. Os usuários irão buscar somente pelo tipo de lixo que querem coletar/doar.
 3. Sistema baseado em dois mapas, um mapa de Doadores e um mapa de Receptores. Doadores farão buscas no mapa de Receptores e vice-versa.
 4. Os lixos serão armazenados em um mapa <std::string nome do lixo, Lixo lixo>
-4a. Qualquer usuário consegue "fazer" o CRUD dos Lixos. No momento do cadastro do usuário, é possível ver todos os lixos já cadastrados e, caso o lixo do usuário não exista, é possível criá-lo e adicioná-lo ao mapa de lixos.
+5. Qualquer usuário consegue "fazer" o CRUD dos Lixos. No momento do cadastro do usuário, é possível ver todos os lixos já cadastrados e, caso o lixo do usuário não exista, é possível criá-lo e adicioná-lo ao mapa de lixos.
