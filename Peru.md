@@ -1,1 +1,1 @@
-Especificações do trabajo!
+Especificaciones del trabajo!
