@@ -6,11 +6,15 @@ Mapa de usuários <int, usuario>, esse "int" corresponde ao id dado a cada usuá
 
 - Encontros: Apenas o requisitado pode confirmar e apenas o requisitante pode dizer que deu certo.
 
-- Encontros serão outra classe distinta. Haverá um terceiro mapa <int, encontro>, onde o int vai ser uma varoávek estática , incrementada no momento em que o usuário escolhe para quem deseja doar/coletar (igual ao processo do id). Na hora da criação do objeto tipo encontro, nos devemos colocar o id tanto no requisitante quanto no requisitado.
+- Encontros serão outra classe distinta. Haverá um terceiro mapa <int, encontro>, onde o int vai ser uma variável estática , incrementada no momento em que o usuário escolhe para quem deseja doar/coletar (igual ao processo do id). Na hora da criação do objeto tipo encontro, nos devemos colocar o id tanto no requisitante quanto no requisitado.
 
-- Todos os menus devem ter uma opçao de retirnar
+- Todos os menus devem ter uma opção de retornar
 
 -Atenção as fotos dos 2 quadros de fluxograma
+
+
+- O primeiro vetor do vetor do mapa geral é relativo aos doadores. 
+- No mapa geral, o primeiro é o doador (0) e o segundo, coletor (1)
 
 
 
