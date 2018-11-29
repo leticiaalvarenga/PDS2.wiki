@@ -15,6 +15,7 @@ Mapa de usuários <int, usuario>, esse "int" corresponde ao id dado a cada usuá
 
 - O primeiro vetor do vetor do mapa geral é relativo aos doadores. 
 - No mapa geral, o primeiro é o doador (0) e o segundo, coletor (1)
+4. "Mas não tinha que ter um CRUD dos lixos?" Sim, temos. Mesmo que implicitamente, os lixos são cadastrados, não como obejtos, mas como strings - onde cada uma tem sua especificação -, juntamente aos objetos dos usuários.
 
 
 
