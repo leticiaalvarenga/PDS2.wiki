@@ -16,10 +16,20 @@ Por fim, para que os detalhes da entrega do lixo possam ser armazenados, foram e
 
 Tratamento de Exceções:
 O tratamento de exceções ocorreu nos momentos em que uma entrada de dados específica é esperada do usuário, de modo a garantir que o programa receba os argumentos necessários para seu funcionamento próprio. Quando perguntas que esperam respostas específicas, como “Digite D para se registrar como doador e C para se registrar como coletor” são feitas, a entrada de dados é posicionada dentro de um try, com a condicional de, se o conteúdo do buffer diferir dessas opções, um throw ocorrerá. A classe exceção foi implementada como tendo um único atributo de string, que consiste na mensagem de erro a ser exibida, e um método para que essa seja impressa na tela no caso de um catch identificar a existência de um lançamento.
+
+
+
+
+
 Classe Endereco:
 A classe encontro contém basicamente os argumentos necessários para armazenar os detalhes do local que faz referência, como em que cidade se situa, o nome do edifício para referência, tal como “CAD 3”, a rua e o número do endereço. As funções da classe têm como objetivo somente propiciar acesso a esses atributos privados, sendo métodos get_, bem como um construtor.
 Classe Encontro:
 A classe encontro possui também argumentos para guardar os detalhes específicos fornecidos por um usuário, sendo esses o dia e hora combinados para a troca de lixo, bem como um objeto da classe Endereco que descreve o local onde ocorrerá tal troca. Há também dois objetos do tipo Usuario, classe a ser discutida em documentação, que são os perfis do coletor e do doador envolvido no encontro da troca específica. Por fim, há dois booleanos um denominado “_deu_certo” e outro “_confirmado”, atributos esses que identificam a situação atual do objeto do tipo encontro, se ele foi confirmado pelos usuários para ocorrer conforme os detalhes solicitados e se ele ocorreu sem problemas.
+
+
+
+
+
 Classe Usuario:
 Cada objeto da classe Usuario corresponde ao perfil de um usuário do sistema de doação de lixo. Os atributos _nome e ID servem como identificadores para cada perfil, o primeiro servindo ao usuário e o segundo ao sistema, enquanto _lixo indica qual natureza de lixo reciclável o usuário tem interesse em trabalhar. O booleano is_doador é a identificação do caráter de atuação de cada usuário, sendo esse identificador passível de troca por uma função da classe, atualização. Por fim, o atributo endereço indica a preferência de local para realização de trocas de material reciclável e a o atributo lixo a determinação do lixo com o qual o usuário se envolve.
 Seus métodos, além do construtor e de funções auxiliares, são as funções disponíveis para utilização dos usuários. As auxiliares são métodos get_ para cada atributo, uma função de transformação do texto de entrada em somente maiúsculas para padronização, conforme discutido, e uma de construção de mensagens contendo conselhos para armazenamento de qualquer tipo de lixo, que são oferecidos a cada usuário no momento que informam sua posse ou interesse de coletar algo de determinada natureza. 
