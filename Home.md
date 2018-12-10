@@ -23,6 +23,8 @@ Por fim, para que os detalhes da entrega do lixo possam ser armazenados, foram e
 
 
 Tratamento de Exceções:
+
+
 O tratamento de exceções ocorreu nos momentos em que uma entrada de dados específica é esperada do usuário, de modo a garantir que o programa receba os argumentos necessários para seu funcionamento próprio. Quando perguntas que esperam respostas específicas, como “Digite D para se registrar como doador e C para se registrar como coletor” são feitas, a entrada de dados é posicionada dentro de um try, com a condicional de, se o conteúdo do buffer diferir dessas opções, um throw ocorrerá. A classe exceção foi implementada como tendo um único atributo de string, que consiste na mensagem de erro a ser exibida, e um método para que essa seja impressa na tela no caso de um catch identificar a existência de um lançamento.
 
 
@@ -30,12 +32,16 @@ O tratamento de exceções ocorreu nos momentos em que uma entrada de dados espe
 
 
 Classe Endereco:
+
+
 A classe encontro contém basicamente os argumentos necessários para armazenar os detalhes do local que faz referência, como em que cidade se situa, o nome do edifício para referência, tal como “CAD 3”, a rua e o número do endereço. As funções da classe têm como objetivo somente propiciar acesso a esses atributos privados, sendo métodos get_, bem como um construtor.
 
 
 
 
 Classe Encontro:
+
+
 A classe encontro possui também argumentos para guardar os detalhes específicos fornecidos por um usuário, sendo esses o dia e hora combinados para a troca de lixo, bem como um objeto da classe Endereco que descreve o local onde ocorrerá tal troca. Há também dois objetos do tipo Usuario, classe a ser discutida em documentação, que são os perfis do coletor e do doador envolvido no encontro da troca específica. 
 
 
