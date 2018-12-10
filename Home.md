@@ -2,7 +2,7 @@ PDS II – TP Final
 Integrantes: Artur Diniz,
 		Daniel Piçarro,
 		Eduardo Ávila,
-		Letícia Alvarenga,
+		Letícia Alvarenga
 
 Introdução e Considerações Gerais:
 O trabalho prático final da disciplina PDS II busca construir um sistema de doação e coleta de lixo, que permitiria a criação, atualização e exclusão de dados em tempo real segundo a vontades dos usuários. Essas opções se estendem tanto para a manipulação de tipos de lixos a serem transportados quanto para os detalhes dos perfis de cada usuário.
